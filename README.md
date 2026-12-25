@@ -1,11 +1,12 @@
 # Simple Server
 
-A basic Node.js server with three routes.
+A basic Express server with three routes.
 
 ## Run
 
 ```bash
-node server.js
+npm install
+npm start
 ```
 
 The server runs at `http://localhost:3000`.

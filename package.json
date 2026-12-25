@@ -1,9 +1,25 @@
 {
   "name": "simple-server",
   "version": "1.0.0",
-  "private": true,
-  "main": "server.js",
+  "description": "A basic Node.js server with three routes.",
+  "main": "index.js",
   "scripts": {
-    "start": "node server.js"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/erikefedavid/simple-server.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/erikefedavid/simple-server/issues"
+  },
+  "homepage": "https://github.com/erikefedavid/simple-server#readme",
+  "dependencies": {
+    "express": "^5.3.0"
   }
 }
